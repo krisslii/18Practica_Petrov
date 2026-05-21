@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:orientation="vertical">
+
+    <Button
+        android:id="@+id/button48"
+        android:layout_width="match_parent"
+        android:layout_height="61dp"
+        android:text="48" />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="49" />
+
+    <Button
+        android:id="@+id/but50"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="50" />
+
+    <Button
+        android:id="@+id/but51"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="51" />
+
+    <Button
+        android:id="@+id/but52"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="52" />
+
+    <Button
+        android:id="@+id/but53"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="53" />
+
+    <Button
+        android:id="@+id/but54"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="54" />
+
+</LinearLayout>
